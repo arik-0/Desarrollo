@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|c:\\users\\arik\\desktop\\desarrollo\\ejercicio d4_g0r_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|c:\\users\\arik\\desktop\\desarrollo\\ejercicio d4_g0r_1\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|solutionrelative:repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|c:\\users\\arik\\desktop\\desarrollo\\ejercicio d4_g0r_1\\excepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|solutionrelative:excepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|c:\\users\\arik\\desktop\\desarrollo\\ejercicio d4_g0r_1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|c:\\users\\arik\\desktop\\desarrollo\\ejercicio d4_g0r_1\\socio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0469DAAE-ED14-4F6C-91F5-EC65FA08200E}|Ejercicio D4_g0r_1.csproj|solutionrelative:socio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Excepciones.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Excepciones.cs",
+              "RelativeDocumentMoniker": "Excepciones.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Excepciones.cs",
+              "RelativeToolTip": "Excepciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T01:18:06.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwDAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:51:42.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Repositorio.cs",
+              "RelativeDocumentMoniker": "Repositorio.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Repositorio.cs",
+              "RelativeToolTip": "Repositorio.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:57:21.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Socio.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Socio.cs",
+              "RelativeDocumentMoniker": "Socio.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Socio.cs",
+              "RelativeToolTip": "Socio.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:53:49.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\Ejercicio D4_g0r_1\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:38:26.24Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

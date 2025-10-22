@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Tp1.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Tp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\repopaquetes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:repopaquetes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\serie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:serie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\repoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:repoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:paquete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\premium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:premium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\canal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:canal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\episodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:episodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\silver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:silver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|c:\\users\\arik\\desktop\\repos\\tp1\\ejercicio 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{97D3B482-F297-494F-BBD8-C260F8398AF9}|Ejercicio 2.csproj|solutionrelative:ejercicio 2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\banko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Ejercicio 1.csproj|c:\\users\\arik\\desktop\\repos\\banco\\operacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\cuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\cajadeahorros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Banco.csproj|c:\\users\\arik\\desktop\\repos\\banco\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B3597-4ED8-499B-B78A-4B79991C8D23}|..\\Banco\\Ejercicio 1.csproj|c:\\users\\arik\\desktop\\repos\\banco\\ejercicio 1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepoPaquetes.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\RepoPaquetes.cs",
+              "RelativeDocumentMoniker": "RepoPaquetes.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\RepoPaquetes.cs",
+              "RelativeToolTip": "RepoPaquetes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:53:04.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RepoClientes.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\RepoClientes.cs",
+              "RelativeDocumentMoniker": "RepoClientes.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\RepoClientes.cs",
+              "RelativeToolTip": "RepoClientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:52:14.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Genero.cs",
+              "RelativeDocumentMoniker": "Genero.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Genero.cs",
+              "RelativeToolTip": "Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:45:14.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Premium.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Premium.cs",
+              "RelativeDocumentMoniker": "Premium.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Premium.cs",
+              "RelativeToolTip": "Premium.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:33:34.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Episodio.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Episodio.cs",
+              "RelativeDocumentMoniker": "Episodio.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Episodio.cs",
+              "RelativeToolTip": "Episodio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:33:16.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Serie.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Serie.cs",
+              "RelativeDocumentMoniker": "Serie.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Serie.cs",
+              "RelativeToolTip": "Serie.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:33:03.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Canal.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Canal.cs",
+              "RelativeDocumentMoniker": "Canal.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Canal.cs",
+              "RelativeToolTip": "Canal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:32:42.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paquete.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Paquete.cs",
+              "RelativeDocumentMoniker": "Paquete.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Paquete.cs",
+              "RelativeToolTip": "Paquete.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:32:19.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Cliente.cs",
+              "RelativeDocumentMoniker": "Cliente.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Cliente.cs",
+              "RelativeToolTip": "Cliente.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:31:53.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAA3wNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:49:10.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Silver.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Silver.cs",
+              "RelativeDocumentMoniker": "Silver.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Silver.cs",
+              "RelativeToolTip": "Silver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:34:07.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CuentaCorriente.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\CuentaCorriente.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\CuentaCorriente.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\CuentaCorriente.cs",
+              "RelativeToolTip": "..\\Banco\\CuentaCorriente.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:52:46.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CajaDeAhorros.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\CajaDeAhorros.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\CajaDeAhorros.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\CajaDeAhorros.cs",
+              "RelativeToolTip": "..\\Banco\\CajaDeAhorros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:53:01.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cuenta.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Cuenta.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\Cuenta.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Cuenta.cs",
+              "RelativeToolTip": "..\\Banco\\Cuenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:52:10.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Cliente.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Cliente.cs",
+              "RelativeToolTip": "..\\Banco\\Cliente.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:51:58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Banko.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Banko.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\Banko.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Banko.cs",
+              "RelativeToolTip": "..\\Banco\\Banko.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:50:55.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ejercicio 1.csproj",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Ejercicio 1.csproj",
+              "RelativeDocumentMoniker": "..\\Banco\\Ejercicio 1.csproj",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Ejercicio 1.csproj",
+              "RelativeToolTip": "..\\Banco\\Ejercicio 1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-19T23:49:54.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Ejercicio 2.csproj",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Ejercicio 2.csproj",
+              "RelativeDocumentMoniker": "Ejercicio 2.csproj",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Tp1\\Ejercicio 2.csproj",
+              "RelativeToolTip": "Ejercicio 2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-19T23:49:55.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\Program.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Program.cs",
+              "RelativeToolTip": "..\\Banco\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:49:47.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Operacion.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Operacion.cs",
+              "RelativeDocumentMoniker": "..\\Banco\\Operacion.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Repos\\Banco\\Operacion.cs",
+              "RelativeToolTip": "..\\Banco\\Operacion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:56:22.353Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

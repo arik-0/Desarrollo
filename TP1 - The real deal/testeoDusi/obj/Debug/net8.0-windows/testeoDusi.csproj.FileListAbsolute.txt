@@ -1,0 +1,7 @@
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.Form1.resources
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.csproj.GenerateResource.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.AssemblyInfoInputs.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.AssemblyInfo.cs
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.csproj.CoreCompileInputs.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\testeoDusi\obj\Debug\net8.0-windows\testeoDusi.csproj.AssemblyReference.cache

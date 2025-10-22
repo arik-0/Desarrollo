@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|c:\\users\\arik\\desktop\\desarrollo\\practicapreparcial3\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|solutionrelative:repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|c:\\users\\arik\\desktop\\desarrollo\\practicapreparcial3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|c:\\users\\arik\\desktop\\desarrollo\\practicapreparcial3\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CEFD4F8-EB90-4405-B96F-CB72BAA6B649}|PracticaPreparcial3.csproj|solutionrelative:alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Repositorio.cs",
+              "RelativeDocumentMoniker": "Repositorio.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Repositorio.cs",
+              "RelativeToolTip": "Repositorio.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwD4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:30:06.834Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Alumno.cs",
+              "RelativeDocumentMoniker": "Alumno.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Alumno.cs",
+              "RelativeToolTip": "Alumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:27:55.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:26:27.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\PracticaPreparcial3\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:21:05.15Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

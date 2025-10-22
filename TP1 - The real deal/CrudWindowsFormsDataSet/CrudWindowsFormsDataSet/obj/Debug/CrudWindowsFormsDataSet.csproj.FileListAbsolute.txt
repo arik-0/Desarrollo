@@ -1,0 +1,23 @@
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.exe.config
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.exe
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.pdb
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csprojAssemblyReference.cache
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.Form1.resources
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.Properties.Resources.resources
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csproj.GenerateResource.cache
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csproj.CoreCompileInputs.cache
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.exe
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.pdb
+C:\Users\Bioxor\source\repos\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.FrmPeople.resources
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.exe.config
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.exe
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\bin\Debug\CrudWindowsFormsDataSet.pdb
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csproj.AssemblyReference.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.exe.config
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.Form1.resources
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.FrmPeople.resources
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.Properties.Resources.resources
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csproj.GenerateResource.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.csproj.CoreCompileInputs.cache
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.exe
+C:\Users\Arik\Desktop\Desarrollo\TP1 - The real deal\CrudWindowsFormsDataSet\CrudWindowsFormsDataSet\obj\Debug\CrudWindowsFormsDataSet.pdb

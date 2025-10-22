@@ -1,0 +1,14 @@
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.AssemblyInfoInputs.cache
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.AssemblyInfo.cs
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.csproj.CoreCompileInputs.cache
+C:\Users\Arik\Desktop\Repos\Banco\bin\Debug\net8.0\Ejercicio 1.exe
+C:\Users\Arik\Desktop\Repos\Banco\bin\Debug\net8.0\Ejercicio 1.deps.json
+C:\Users\Arik\Desktop\Repos\Banco\bin\Debug\net8.0\Ejercicio 1.runtimeconfig.json
+C:\Users\Arik\Desktop\Repos\Banco\bin\Debug\net8.0\Ejercicio 1.dll
+C:\Users\Arik\Desktop\Repos\Banco\bin\Debug\net8.0\Ejercicio 1.pdb
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.dll
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\refint\Ejercicio 1.dll
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.pdb
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\Ejercicio 1.genruntimeconfig.cache
+C:\Users\Arik\Desktop\Repos\Banco\obj\Debug\net8.0\ref\Ejercicio 1.dll

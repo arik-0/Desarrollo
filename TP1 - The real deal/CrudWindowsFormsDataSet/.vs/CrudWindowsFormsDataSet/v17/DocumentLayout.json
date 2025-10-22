@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|c:\\users\\arik\\desktop\\desarrollo\\tp1 - the real deal\\crudwindowsformsdataset\\crudwindowsformsdataset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\frmpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\dscrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\dscrud.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\crudwindowsformsdataset\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1693D290-69A8-466C-A391-CBBBAD0B9F52}|CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet.csproj|solutionrelative:crudwindowsformsdataset\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.Designer.cs",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:36:19.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.cs",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.cs [Design]",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:36:16.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dsCrud.xsd",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\dsCrud.xsd",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\dsCrud.xsd",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\dsCrud.xsd",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\dsCrud.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-09-03T01:35:04.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataSet1.xsd",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\DataSet1.xsd",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\DataSet1.xsd",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\DataSet1.xsd",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\DataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-09-03T01:35:01.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.cs",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\Form1.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Form1.cs",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:34:11.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\App.config",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\App.config",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\App.config",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-03T01:33:08.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Program.cs",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\Program.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\Program.cs",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:30:36.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPeople.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\FrmPeople.cs",
+              "RelativeDocumentMoniker": "CrudWindowsFormsDataSet\\FrmPeople.cs",
+              "ToolTip": "C:\\Users\\Arik\\Desktop\\Desarrollo\\TP1 - The real deal\\CrudWindowsFormsDataSet\\CrudWindowsFormsDataSet\\FrmPeople.cs [Design]",
+              "RelativeToolTip": "CrudWindowsFormsDataSet\\FrmPeople.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:51:53.109Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
