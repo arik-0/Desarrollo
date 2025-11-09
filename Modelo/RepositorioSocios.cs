@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Modelo
 {
-    public sealed class RepositorioSocios
+  /*  public sealed class RepositorioSocios
     {
         private static readonly RepositorioSocios instancia = new RepositorioSocios();
         public static RepositorioSocios Instancia
@@ -16,7 +16,7 @@ namespace Modelo
         private RepositorioSocios()
         {
         }
-        public void AgregarSocio(Entidades.Socio socio)
+        public void AgregarSocio(Entidades.Movimiento socio)
         {
             using (var context = new Context())
             {
@@ -24,7 +24,7 @@ namespace Modelo
                 context.SaveChanges();
             }
         }
-        public void EliminarSocio(Entidades.Socio socio)
+        public void EliminarSocio(Entidades.Movimiento socio)
         {
             using (var context = new Context())
             {
@@ -32,7 +32,7 @@ namespace Modelo
                 context.SaveChanges();
             }
         }
-        public void ModificarSocio(Entidades.Socio socio)
+        public void ModificarSocio(Entidades.Movimiento socio)
         {
             using (var context = new Context())
             {
@@ -40,12 +40,12 @@ namespace Modelo
                 context.SaveChanges();
             }
         }
-        public IReadOnlyCollection<Entidades.Socio> ListarSocios()
+        public IReadOnlyCollection<Entidades.Movimiento> ListarSocios()
         {
             using (var context = new Context())
             {
                 return context.Socios.ToList().AsReadOnly();
             }
         }
-    }
+    }*/
 }

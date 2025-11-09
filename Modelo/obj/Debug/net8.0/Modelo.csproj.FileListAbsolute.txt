@@ -15,3 +15,4 @@ C:\Users\Arik\Desktop\Desarrollo\Modelo\obj\Debug\net8.0\refint\Modelo.dll
 C:\Users\Arik\Desktop\Desarrollo\Modelo\obj\Debug\net8.0\Modelo.pdb
 C:\Users\Arik\Desktop\Desarrollo\Modelo\obj\Debug\net8.0\Modelo.genruntimeconfig.cache
 C:\Users\Arik\Desktop\Desarrollo\Modelo\obj\Debug\net8.0\ref\Modelo.dll
+C:\Users\Arik\Desktop\Desarrollo\Modelo\obj\Debug\net8.0\Modelo.sourcelink.json

@@ -11,3 +11,4 @@ C:\Users\Arik\Desktop\Desarrollo\Entidades\obj\Debug\net8.0\refint\Entidades.dll
 C:\Users\Arik\Desktop\Desarrollo\Entidades\obj\Debug\net8.0\Entidades.pdb
 C:\Users\Arik\Desktop\Desarrollo\Entidades\obj\Debug\net8.0\Entidades.genruntimeconfig.cache
 C:\Users\Arik\Desktop\Desarrollo\Entidades\obj\Debug\net8.0\ref\Entidades.dll
+C:\Users\Arik\Desktop\Desarrollo\Entidades\obj\Debug\net8.0\Entidades.sourcelink.json

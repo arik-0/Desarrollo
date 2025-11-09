@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Controlador
-{
+{/*
     public class ControladorSocio
     {
         private RepositorioSocios repoSocio;
@@ -35,14 +35,15 @@ namespace Controlador
             return repoSocio.ListarSocios();
         }
 
-        public void ModificarSocio(Socio socio)
+        public bool ModificarSocio(Socio socio)
         {
             repoSocio.ModificarSocio(socio);
+            return true;
         }
 
         public void EliminarSocio(Socio socio)
         {
             repoSocio.EliminarSocio(socio);
         }
-    }
+    }*/
 }

@@ -22,81 +22,23 @@ namespace Modelo.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("Entidades.Libro", b =>
+            modelBuilder.Entity("Entidades.Cliente", b =>
                 {
-                    b.Property<int>("LibroId")
+                    b.Property<int>("ClienteId")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("LibroId"));
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("ClienteId"));
 
-                    b.Property<string>("Autor")
+                    b.Property<string>("Apellido")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Estado")
+                    b.Property<string>("Dni")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("ISBN")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Titulo")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("LibroId");
-
-                    b.ToTable("Libros");
-                });
-
-            modelBuilder.Entity("Entidades.Prestamo", b =>
-                {
-                    b.Property<int>("PrestamoId")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("PrestamoId"));
-
-                    b.Property<DateTime>("FechaDevolucion")
-                        .HasColumnType("datetime2");
-
-                    b.Property<DateTime>("FechaPrestamo")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("LibroAsociadoLibroId")
-                        .HasColumnType("int");
-
-                    b.Property<int>("SocioAsociadoSocioId")
-                        .HasColumnType("int");
-
-                    b.HasKey("PrestamoId");
-
-                    b.HasIndex("LibroAsociadoLibroId");
-
-                    b.HasIndex("SocioAsociadoSocioId");
-
-                    b.ToTable("Prestamos");
-                });
-
-            modelBuilder.Entity("Entidades.Socio", b =>
-                {
-                    b.Property<int>("SocioId")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("SocioId"));
-
-                    b.Property<string>("DNI")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Email")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("NombreCompleto")
+                    b.Property<string>("Nombre")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
@@ -104,28 +46,94 @@ namespace Modelo.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("SocioId");
+                    b.HasKey("ClienteId");
 
-                    b.ToTable("Socios");
+                    b.ToTable("Clientes");
                 });
 
-            modelBuilder.Entity("Entidades.Prestamo", b =>
+            modelBuilder.Entity("Entidades.CuentaCorriente", b =>
                 {
-                    b.HasOne("Entidades.Libro", "LibroAsociado")
-                        .WithMany()
-                        .HasForeignKey("LibroAsociadoLibroId")
+                    b.Property<int>("CuentaCorrienteId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CuentaCorrienteId"));
+
+                    b.Property<int>("ClienteId")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("Saldo")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("CuentaCorrienteId");
+
+                    b.HasIndex("ClienteId");
+
+                    b.ToTable("Cuentas");
+                });
+
+            modelBuilder.Entity("Entidades.Movimiento", b =>
+                {
+                    b.Property<int>("MovimientoId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("MovimientoId"));
+
+                    b.Property<int>("CuentaCorrienteId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Descripcion")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("Fecha")
+                        .HasColumnType("datetime2");
+
+                    b.Property<decimal>("Monto")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("Tipo")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("MovimientoId");
+
+                    b.HasIndex("CuentaCorrienteId");
+
+                    b.ToTable("Movimientos");
+                });
+
+            modelBuilder.Entity("Entidades.CuentaCorriente", b =>
+                {
+                    b.HasOne("Entidades.Cliente", "Cliente")
+                        .WithMany("Cuentas")
+                        .HasForeignKey("ClienteId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Entidades.Socio", "SocioAsociado")
-                        .WithMany()
-                        .HasForeignKey("SocioAsociadoSocioId")
+                    b.Navigation("Cliente");
+                });
+
+            modelBuilder.Entity("Entidades.Movimiento", b =>
+                {
+                    b.HasOne("Entidades.CuentaCorriente", "CuentaCorriente")
+                        .WithMany("Movimientos")
+                        .HasForeignKey("CuentaCorrienteId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("LibroAsociado");
+                    b.Navigation("CuentaCorriente");
+                });
 
-                    b.Navigation("SocioAsociado");
+            modelBuilder.Entity("Entidades.Cliente", b =>
+                {
+                    b.Navigation("Cuentas");
+                });
+
+            modelBuilder.Entity("Entidades.CuentaCorriente", b =>
+                {
+                    b.Navigation("Movimientos");
                 });
 #pragma warning restore 612, 618
         }

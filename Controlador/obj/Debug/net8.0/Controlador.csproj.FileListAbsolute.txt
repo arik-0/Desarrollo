@@ -17,3 +17,4 @@ C:\Users\Arik\Desktop\Desarrollo\Controlador\obj\Debug\net8.0\refint\Controlador
 C:\Users\Arik\Desktop\Desarrollo\Controlador\obj\Debug\net8.0\Controlador.pdb
 C:\Users\Arik\Desktop\Desarrollo\Controlador\obj\Debug\net8.0\Controlador.genruntimeconfig.cache
 C:\Users\Arik\Desktop\Desarrollo\Controlador\obj\Debug\net8.0\ref\Controlador.dll
+C:\Users\Arik\Desktop\Desarrollo\Controlador\obj\Debug\net8.0\Controlador.sourcelink.json
