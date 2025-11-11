@@ -7,6 +7,7 @@ namespace Controlador
     public class ControladorCuenta
     {
         private static ControladorCuenta _instancia;
+        
 
         public static ControladorCuenta Instancia
         {
@@ -17,6 +18,8 @@ namespace Controlador
                 return _instancia;
             }
         }
+       
+        
 
         private readonly RepositorioCuenta repo = RepositorioCuenta.Instancia;
 

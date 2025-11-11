@@ -12,8 +12,8 @@ namespace Entidades
         public decimal Saldo { get; set; }
 
         public int ClienteId { get; set; }
-        public virtual Cliente Cliente { get; set; }
 
         public virtual List<Movimiento> Movimientos { get; set; } = new();
+
     }
 }

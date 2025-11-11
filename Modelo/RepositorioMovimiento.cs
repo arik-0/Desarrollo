@@ -69,5 +69,6 @@ namespace Modelo
             using (var context = new Context())
                 return context.Movimientos.Where(m => m.CuentaCorrienteId == cuentaId).ToList();
         }
+
     }
 }

@@ -43,8 +43,8 @@ namespace Modelo.Migrations
                         name: "FK_Cuentas_Clientes_ClienteId",
                         column: x => x.ClienteId,
                         principalTable: "Clientes",
-                        principalColumn: "ClienteId",
-                        onDelete: ReferentialAction.Cascade);
+                        principalColumn: "ClienteId");
+                        
                 });
 
             migrationBuilder.CreateTable(
@@ -66,8 +66,7 @@ namespace Modelo.Migrations
                         name: "FK_Movimientos_Cuentas_CuentaCorrienteId",
                         column: x => x.CuentaCorrienteId,
                         principalTable: "Cuentas",
-                        principalColumn: "CuentaCorrienteId",
-                        onDelete: ReferentialAction.Cascade);
+                        principalColumn: "CuentaCorrienteId");
                 });
 
             migrationBuilder.CreateIndex(

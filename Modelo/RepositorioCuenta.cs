@@ -70,6 +70,61 @@ namespace Modelo
             using (var context = new Context())
                 return context.Cuentas.ToList();
         }
+        public bool ImprimirInforme(int cuentaId, out string mensaje)
+        {
+            try
+            {
+                var cuenta = _instancia.ObtenerPorId(cuentaId);
+                if (cuenta == null)
+                {
+                    mensaje = "No se encontró la cuenta especificada.";
+                    return false;
+                }
+
+                string rutaCarpeta = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Reportes", "Cuentas");
+                if (!Directory.Exists(rutaCarpeta))
+                    Directory.CreateDirectory(rutaCarpeta);
+
+                string nombreArchivo = $"Cuenta_{cuenta.CuentaCorrienteId}.txt";
+                string rutaArchivo = Path.Combine(rutaCarpeta, nombreArchivo);
+
+                using (StreamWriter writer = new StreamWriter(rutaArchivo, false))
+                {
+                    writer.WriteLine("========================================");
+                    writer.WriteLine("          INFORME DE CUENTA");
+                    writer.WriteLine("========================================");
+                    writer.WriteLine($"Fecha del informe: {DateTime.Now}");
+                    writer.WriteLine($"ID Cuenta: {cuenta.CuentaCorrienteId}");
+                    writer.WriteLine($"ID Cliente: {cuenta.ClienteId}");
+                    writer.WriteLine($"Saldo actual: ${cuenta.Saldo:F2}");
+                    writer.WriteLine("========================================");
+                    writer.WriteLine();
+                    writer.WriteLine("🔹 HISTORIAL DE MOVIMIENTOS:");
+                    writer.WriteLine("----------------------------------------");
+
+                    if (cuenta.Movimientos == null || cuenta.Movimientos.Count == 0)
+                    {
+                        writer.WriteLine("Sin movimientos registrados.");
+                    }
+                    else
+                    {
+                        foreach (var mov in cuenta.Movimientos)
+                            writer.WriteLine($"[{mov.Fecha}] {mov.Descripcion} - Monto: ${mov.Monto:F2}");
+                    }
+
+                    writer.WriteLine("----------------------------------------");
+                    writer.WriteLine("Fin del informe");
+                }
+
+                mensaje = "Informe generado correctamente en: " + rutaArchivo;
+                return true;
+            }
+            catch (Exception ex)
+            {
+                mensaje = "Error al generar el informe: " + ex.Message;
+                return false;
+            }
+        }
     }
 }
 
