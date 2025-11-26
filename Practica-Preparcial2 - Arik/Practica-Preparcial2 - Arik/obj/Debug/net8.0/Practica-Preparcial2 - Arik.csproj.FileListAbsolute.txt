@@ -1,0 +1,14 @@
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\bin\Debug\net8.0\Practica-Preparcial2 - Arik.exe
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\bin\Debug\net8.0\Practica-Preparcial2 - Arik.deps.json
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\bin\Debug\net8.0\Practica-Preparcial2 - Arik.runtimeconfig.json
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\bin\Debug\net8.0\Practica-Preparcial2 - Arik.dll
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\bin\Debug\net8.0\Practica-Preparcial2 - Arik.pdb
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.AssemblyInfoInputs.cache
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.AssemblyInfo.cs
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.csproj.CoreCompileInputs.cache
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.dll
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\refint\Practica-Preparcial2 - Arik.dll
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.pdb
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\Practica-Preparcial2 - Arik.genruntimeconfig.cache
+C:\Users\Arik\source\repos\Practica-Preparcial2 - Arik\obj\Debug\net8.0\ref\Practica-Preparcial2 - Arik.dll
